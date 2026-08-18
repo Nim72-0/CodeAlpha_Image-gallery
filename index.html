@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, viewport-fit=cover" />
+  <title> LUMINÉ GALLERY </title>
+  <!-- Google Font & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== HERO SECTION ===== -->
+  <header class="hero">
+    <div class="overlay">
+      <h1>✨ LUMINÉ GALLERY</h1>
+      <p>Curate your moments • phone upload • instant preview</p>
+      <div class="stats">
+        <div class="card"><h2 id="imageCount">8</h2><span>Photos</span></div>
+        <div class="card"><h2>5</h2><span>Collections</span></div>
+        <div class="card"><h2>4K</h2><span>Quality</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== ADD PHOTO PANEL ===== -->
+  <section class="add-panel">
+    <div class="add-card">
+      <input type="text" id="imageUrlInput" placeholder="Paste image URL (https://...)" value="https://picsum.photos/400/300?random=101" />
+      <input type="text" id="imageTitleInput" placeholder="Title" value="Serene View" />
+      <select id="categorySelect">
+        <option value="nature">🌿 Nature</option>
+        <option value="animal">🐼 Animals</option>
+        <option value="city">🏙️ City</option>
+        <option value="food">🍔 Food</option>
+        <option value="other" selected>✨ Other</option>
+      </select>
+      <div class="phone-upload">
+        <label for="phoneFileInput"><i class="fas fa-mobile-alt"></i> Phone</label>
+        <input type="file" id="phoneFileInput" accept="image/*" capture="environment" />
+        <span id="file-name">No file</span>
+      </div>
+      <button class="btn-add" id="addPhotoBtn"><i class="fas fa-plus-circle"></i> Add</button>
+    </div>
+  </section>
+
+  <!-- ===== SEARCH ===== -->
+  <section class="search-section">
+    <input type="text" id="searchBox" placeholder="🔍 Search by name or category..." />
+  </section>
+
+  <!-- ===== FILTER BUTTONS ===== -->
+  <section class="buttons" id="filterButtons">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="nature">🌿 Nature</button>
+    <button data-filter="animal">🐼 Animals</button>
+    <button data-filter="city">🏙️ City</button>
+    <button data-filter="food">🍔 Food</button>
+    <button data-filter="other">✨ Other</button>
+  </section>
+
+  <!-- ===== GALLERY GRID ===== -->
+  <section class="gallery" id="galleryContainer"></section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div id="lightbox">
+    <span class="close">&times;</span>
+    <button class="prev">‹</button>
+    <img id="lightbox-img" src="" alt="preview" />
+    <button class="next">›</button>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <h3>Luminé Gallery</h3>
+    <p>designed for visual storytellers</p>
+    <div class="social">
+      <i class="fab fa-facebook"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-github"></i>
+      <i class="fab fa-linkedin"></i>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
